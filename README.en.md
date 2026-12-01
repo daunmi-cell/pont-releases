@@ -107,6 +107,8 @@ The first time you open Pont, it asks for **the key you received when you bought
 starts with `PONT-`), paste it and click **Activate**. You only need to do this **once on each computer**, and
 it doesn't need internet.
 
+Don't have a key? Write to **[daunmi@outlook.com](mailto:daunmi@outlook.com)**.
+
 ## Updates itself
 
 When there's a new version, Pont shows a notice at the top of the window. Click **Update**: it downloads

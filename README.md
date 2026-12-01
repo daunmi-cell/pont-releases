@@ -108,6 +108,8 @@ Entra en **[la última versión](https://github.com/daunmi-cell/pont-releases/re
 La primera vez que abres Pont, te pide **la clave que recibiste al comprarlo**. Cópiala entera (empieza por
 `PONT-`), pégala y pulsa **Activar**. Solo hay que hacerlo **una vez en cada ordenador** y no necesita internet.
 
+¿No tienes clave? Escribe a **[daunmi@outlook.com](mailto:daunmi@outlook.com)**.
+
 ## Se actualiza sola
 
 Cuando hay una versión nueva, Pont lo avisa arriba de la ventana. Pulsa **Actualizar**: la descarga,

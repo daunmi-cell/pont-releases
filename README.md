@@ -5,8 +5,8 @@
 <h1 align="center">Pont</h1>
 
 <p align="center">
-  <b>Gestor de archivos de dos paneles para Windows y Mac.</b><br>
-  La navaja suiza para tus archivos: copiar, ordenar, ver, editar y compartir sin volver al Explorador ni al Finder.
+  <b>Tu navaja suiza para archivos, fotos y PDF.</b><br>
+  Gestor de archivos de dos paneles para Windows: copiar, ordenar, ver, editar y compartir sin volver al Explorador.
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
 Pont muestra **dos carpetas a la vez**, una al lado de la otra, para pasar archivos de una a otra con
 un clic o arrastrando. Copia con cuidado: **comprueba cada archivo** después de copiarlo y, si algo
 falla, el original no se toca. También funciona bien con carpetas de nube (OneDrive, Dropbox, pCloud,
-Synology Drive…).
+Synology Drive…) y puede **entrar en Dropbox y OneDrive sin tener instalada su app**.
 
 Y no se queda ahí: ve fotos, vídeos y PDF, edita PDF y textos, convierte fotos, abre ZIP y RAR, se
 conecta a servidores y te deja pasar archivos al móvil. Todo desde la misma ventana.
@@ -45,7 +45,9 @@ conecta a servidores y te deja pasar archivos al móvil. Todo desde la misma ven
 - 🖼️ **Fotos**: girar y recortar, convertir (también las HEIC del iPhone), reducir para enviar y crear un PDF con varias fotos.
 - 📦 **ZIP, RAR y 7z**: se abren como una carpeta más.
 - 📱 **Pasar archivos al móvil por Wi-Fi** con un código QR, sin instalar nada en el móvil.
+- ☁️ **Dropbox y OneDrive sin su app**: entras con tu cuenta en su página oficial y tus archivos salen en Pont como una carpeta más.
 - 🌐 **Servidores SFTP, FTP y WebDAV** como si fueran una carpeta.
+- 🐞 **Informar de un problema** desde la propia app, con una captura de la ventana si quieres.
 - ⚖️ **Comparar carpetas** y ver qué falta o qué es más nuevo en cada lado.
 - 🏷️ **Etiquetas de colores**, renombrar muchos archivos a la vez, columnas a tu gusto y barra de botones configurable.
 - 🌓 **Modo claro y oscuro**, y en **español, inglés y japonés** (elige solo el idioma de tu sistema).
@@ -74,7 +76,7 @@ Entra en **[la última versión](https://github.com/daunmi-cell/pont-releases/re
 | Sistema | Archivo |
 |---|---|
 | **Windows 10 y 11** (64 bits) | `Pont_X.Y.Z_x64-setup.exe` (recomendado) o `Pont_X.Y.Z_x64_en-US.msi` |
-| **Mac** (Intel y Apple Silicon) | `Pont_X.Y.Z_universal.dmg` |
+| **Mac** | Próximamente |
 
 *(X.Y.Z es el número de la versión. Los archivos `.sig`, `.tar.gz` y `latest.json` son para las actualizaciones: no hace falta descargarlos.)*
 
@@ -89,7 +91,7 @@ Entra en **[la última versión](https://github.com/daunmi-cell/pont-releases/re
 > Si el navegador (por ejemplo Edge) dice que el archivo «no se descarga habitualmente», pulsa en los
 > **tres puntos** junto a la descarga y elige **Conservar**.
 
-### En Mac
+### En Mac (cuando esté disponible)
 
 1. Abre el archivo `.dmg` y **arrastra Pont a la carpeta Aplicaciones**.
 2. La primera vez, el Mac dirá que **no puede comprobar el desarrollador** de Pont. Es normal: la app no
@@ -117,5 +119,7 @@ comprueba que es auténtica (va firmada), la instala y se vuelve a abrir. No hac
 
 ## Privacidad
 
-Pont trabaja en tu ordenador. No envía tus archivos a ningún sitio: solo se conecta a internet para mirar
-si hay versión nueva (y a los servidores o enlaces que tú abras).
+Pont trabaja en tu ordenador y no tiene servidores propios. No envía tus archivos a ningún sitio: se conecta
+a internet para mirar si hay versión nueva, a las cuentas y servidores que tú abras (directamente desde tu
+ordenador) y, solo si tú lo pides, para enviar un informe de problema.
+Lee la **[política de privacidad](PRIVACY.md#español)** completa.

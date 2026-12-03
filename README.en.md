@@ -5,8 +5,8 @@
 <h1 align="center">Pont</h1>
 
 <p align="center">
-  <b>A two-pane file manager for Windows and Mac.</b><br>
-  The Swiss Army knife for your files: copy, organize, view, edit and share without going back to File Explorer or Finder.
+  <b>Your Swiss Army knife for files, photos and PDFs.</b><br>
+  A two-pane file manager for Windows: copy, organize, view, edit and share without going back to File Explorer.
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="capturas/ingles.png" alt="Pont in English with two panes, the right-click menu and the info panel" width="900">
+  <img src="capturas/ingles.png" alt="Pont in English with two panes, Dropbox and OneDrive in the sidebar and the info panel" width="900">
 </p>
 
 ## What is Pont?
@@ -42,7 +42,9 @@ archives, connect to servers and send files to your phone. All from the same win
 - 🖼️ **Photos**: rotate and crop, convert (including iPhone HEIC), shrink for sending, and make a PDF from several photos.
 - 📦 **ZIP, RAR and 7z** open like any other folder.
 - 📱 **Send files to your phone over Wi-Fi** with a QR code, nothing to install on the phone.
+- ☁️ **Dropbox and OneDrive without their app**: sign in on their official page and your files show up in Pont like any other folder.
 - 🌐 **SFTP, FTP and WebDAV servers** open like a folder.
+- 🐞 **Report a problem** from inside the app, with a screenshot of the window if you want.
 - ⚖️ **Compare folders** to see what's missing or newer on each side.
 - 🏷️ **Color tags**, batch rename, the columns you want and a customizable toolbar.
 - 🌓 **Light and dark mode**, in **English, Spanish and Japanese** (it picks your system language).
@@ -73,7 +75,7 @@ Open **[the latest version](https://github.com/daunmi-cell/pont-releases/release
 | System | File |
 |---|---|
 | **Windows 10 and 11** (64-bit) | `Pont_X.Y.Z_x64-setup.exe` (recommended) or `Pont_X.Y.Z_x64_en-US.msi` |
-| **Mac** (Intel and Apple Silicon) | `Pont_X.Y.Z_universal.dmg` |
+| **Mac** | Coming soon |
 
 *(X.Y.Z is the version number. The `.sig`, `.tar.gz` and `latest.json` files are for updates: you don't need them.)*
 
@@ -87,7 +89,7 @@ Open **[the latest version](https://github.com/daunmi-cell/pont-releases/release
 > If your browser (for example Edge) says the file "isn't commonly downloaded", click the **three dots**
 > next to the download and choose **Keep**.
 
-### On Mac
+### On Mac (when available)
 
 1. Open the `.dmg` file and **drag Pont into the Applications folder**.
 2. The first time, your Mac will say it **can't verify the developer** of Pont. That's normal: the app isn't
@@ -116,5 +118,7 @@ the new version, checks that it's genuine (it's signed), installs it and reopens
 
 ## Privacy
 
-Pont works on your computer. It doesn't send your files anywhere: it only goes online to check for a new
-version (and to the servers or links you open yourself).
+Pont works on your computer and has no servers of its own. It doesn't send your files anywhere: it goes online
+to check for a new version, to the accounts and servers you open (directly from your computer) and, only if
+you ask, to send a problem report.
+Read the full **[privacy policy](PRIVACY.md#english)**.
